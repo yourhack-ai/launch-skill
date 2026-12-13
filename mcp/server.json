@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yourhack-ai/yourhack",
+  "title": "yourhack.ai: launch your app",
+  "description": "List an app, side project or AI tool on yourhack.ai, a free launch directory, straight from your AI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yourhack.ai",
+  "repository": {
+    "url": "https://github.com/yourhack-ai/launch-skill",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yourhack.ai/mcp"
+    }
+  ]
+}
