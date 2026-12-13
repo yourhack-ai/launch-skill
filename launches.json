@@ -1,6 +1,6 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 110,
+  "count": 107,
   "launches": [
     {
       "id": "cpcpcbcb",
@@ -693,31 +693,11 @@
       "featured": false
     },
     {
-      "id": "a777aa",
-      "name": "A777AA Vehicle Cost Calculator",
-      "url": "https://yourhack.ai/directory/a777aa",
-      "externalUrl": "https://a777aa.ru/static/downloads/kalkulyator-sebestoimosti-avto.html",
-      "tagline": "Estimate vehicle cost and margin from the expenses you enter",
-      "category": "finance",
-      "listedAt": "2026-10-05",
-      "featured": false
-    },
-    {
       "id": "homade",
       "name": "Homade Salon Staff Utilization Calculator",
       "url": "https://yourhack.ai/directory/homade",
       "externalUrl": "https://homade.ru/downloads/kalkulyator-zagruzki-masterov.html",
       "tagline": "Compare available and booked specialist hours in a salon",
-      "category": "tools",
-      "listedAt": "2026-10-05",
-      "featured": false
-    },
-    {
-      "id": "auto555",
-      "name": "Auto555 Car Rental Utilization Calculator",
-      "url": "https://yourhack.ai/directory/auto555",
-      "externalUrl": "https://auto555.ru/downloads/kalkulyator-zagruzki-avto.html",
-      "tagline": "Compare booked vehicle days and export a rental fleet estimate",
       "category": "tools",
       "listedAt": "2026-10-05",
       "featured": false
@@ -790,16 +770,6 @@
       "tagline": "Provides free client-side AI tools and practitioner guides.",
       "category": "ai",
       "listedAt": "2026-09-15",
-      "featured": false
-    },
-    {
-      "id": "wolfloyee",
-      "name": "Wolfloyee",
-      "url": "https://yourhack.ai/directory/wolfloyee",
-      "externalUrl": "https://wolfloyee.com/",
-      "tagline": "Anonymous team harmony survey in 3 questions",
-      "category": "productivity",
-      "listedAt": "2026-09-12",
       "featured": false
     },
     {

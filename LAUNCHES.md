@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-12 09:44 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-13 21:54 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -110,7 +110,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [tmps.fyi](https://yourhack.ai/directory/tmps): Share text, images, files and screenshots across devices · [tmps.fyi](https://tmps.fyi/)
 - [Trakey-Flow](https://yourhack.ai/directory/trakey-flow): Organize tasks for teams and families in one place. · [trakey-flow.com](https://trakey-flow.com/)
 - [HireFlow](https://yourhack.ai/directory/hireflow): Free ATS resume checker with instant score, no signup · [hireflow.net](https://hireflow.net/)
-- [Wolfloyee](https://yourhack.ai/directory/wolfloyee): Anonymous team harmony survey in 3 questions · [wolfloyee.com](https://wolfloyee.com/)
 - [Audioscapes](https://yourhack.ai/directory/audioscap): Provides lo-fi music and soundscapes for studying and relaxation. · [audioscap.es](https://audioscap.es/)
 
 ### Finance
@@ -118,7 +117,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [liquidation.lol](https://yourhack.ai/directory/liquidation-lol): Watch crypto traders get liquidated in real time · [liquidation.lol](https://liquidation.lol/)
 - [Free MRR growth calculator](https://yourhack.ai/directory/kossinlabs): Project SaaS MRR month by month from new revenue, churn and expansion, and see the ceiling where churn cancels growth. · [kossinlabs.com](https://kossinlabs.com/tools/mrr-growth-calculator/)
 - [SnapPChart](https://yourhack.ai/directory/snappchart): AI that grades your trading chart before you enter · [snappchart.app](https://www.snappchart.app/)
-- [A777AA Vehicle Cost Calculator](https://yourhack.ai/directory/a777aa): Estimate vehicle cost and margin from the expenses you enter · [a777aa.ru](https://a777aa.ru/static/downloads/kalkulyator-sebestoimosti-avto.html)
 - [Compost Interest Calculator](https://yourhack.ai/directory/calcula-2): Calculates compound interest for investments · [calcula.it](https://calcula.it/calcolatore-interesse-composto)
 - [Calcula.it](https://yourhack.ai/directory/calcula): Financial calculators and formulas for savings, loans, and investments · [calcula.it](https://calcula.it/)
 - [Deemzo](https://yourhack.ai/directory/deemzo): Evaluate fixed-price projects by combining contract value, external costs, estimated work, availability, minimum rate… · [deemzo.com](https://deemzo.com/)
@@ -177,7 +175,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Random Pokemon Generator](https://yourhack.ai/directory/randompokemon): Roll a random Pokemon from all 1025 species, filtered by type, generation or region. · [randompokemon.online](https://randompokemon.online/)
 - [Wheel Spinner](https://yourhack.ai/directory/randomizerlab): Random outcome generator with editable entries and features · [randomizerlab.com](https://randomizerlab.com/wheel-spinner/)
 - [Homade Salon Staff Utilization Calculator](https://yourhack.ai/directory/homade): Compare available and booked specialist hours in a salon · [homade.ru](https://homade.ru/downloads/kalkulyator-zagruzki-masterov.html)
-- [Auto555 Car Rental Utilization Calculator](https://yourhack.ai/directory/auto555): Compare booked vehicle days and export a rental fleet estimate · [auto555.ru](https://auto555.ru/downloads/kalkulyator-zagruzki-avto.html)
 - [Toolbantu](https://yourhack.ai/directory/toolbantu): Free, browser-based tools for image compression, JSON formatting, and more. · [toolbantu.com](https://toolbantu.com/)
 - [Cooking Calculators & Converters](https://yourhack.ai/directory/utilovo-3): Converts between units for cooking, baking, and air fryer use · [utilovo.com](https://utilovo.com/tools/cooking/)
 - [ScanChess](https://yourhack.ai/directory/scanchess): Converts chess board images and handwritten scoresheets to FEN and PGN · [scanchess.com](https://scanchess.com/)
