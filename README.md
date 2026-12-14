@@ -28,6 +28,14 @@ git clone https://github.com/yourhack-ai/launch-skill
 mkdir -p ~/.claude/skills && cp -r launch-skill/skills/launch ~/.claude/skills/launch
 ```
 
+In Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/yourhack-ai/launch-skill
+```
+
+This loads the same skill plus the [yourhack MCP server](https://yourhack.ai/developers). The install asks for an optional yourhack API key (from [yourhack.ai/my](https://yourhack.ai/my)), stored in your system keychain; without it the skill and `where_to_launch` still work.
+
 Other agents: `skills/launch` is a plain `SKILL.md` folder. If your agent supports skills in this format, put the folder where it looks for them. If not, ask it to read `skills/launch/SKILL.md` and follow it.
 
 ## What you get
@@ -95,6 +103,7 @@ skills/launch/
   scripts/launchkit.mjs    check, sites, count, fit
 examples/LAUNCH.example.md   a full example
 .claude-plugin/          plugin and marketplace manifests
+gemini-extension.json    Gemini CLI extension manifest
 ```
 
 Also in this repo: [LAUNCHES.md](./LAUNCHES.md), the launch list from yourhack.ai, synced every 6 hours, with the free API and its clients.
