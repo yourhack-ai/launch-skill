@@ -3,16 +3,32 @@
   "name": "io.github.yourhack-ai/yourhack",
   "title": "yourhack.ai: launch your app",
   "description": "List an app, side project or AI tool on yourhack.ai, a free launch directory, straight from your AI.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://yourhack.ai",
   "repository": {
     "url": "https://github.com/yourhack-ai/launch-skill",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://yourhack.ai/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://yourhack.ai/mcp"
+      "url": "https://yourhack.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. \"Bearer <your yourhack API key>\". Create the key on https://yourhack.ai/my. launch_project, project_status and fast_track need it; where_to_launch works without it.",
+          "placeholder": "Bearer yhk_...",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
