@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 107,
+  "count": 108,
   "launches": [
+    {
+      "id": "pdftexttools",
+      "name": "PDF Text Tools",
+      "url": "https://yourhack.ai/directory/pdftexttools",
+      "externalUrl": "https://pdftexttools.com/",
+      "tagline": "Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded, no signup…",
+      "category": "tools",
+      "listedAt": "2026-12-14",
+      "featured": false
+    },
     {
       "id": "cpcpcbcb",
       "name": "Cloud Clipboard",
