@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 108,
+  "count": 109,
   "launches": [
+    {
+      "id": "ideaproof",
+      "name": "IdeaProof",
+      "url": "https://yourhack.ai/directory/ideaproof",
+      "externalUrl": "https://ideaproof.io/",
+      "tagline": "AI startup idea validator",
+      "category": "ai",
+      "listedAt": "2026-12-17",
+      "featured": false
+    },
     {
       "id": "pdftexttools",
       "name": "PDF Text Tools",
