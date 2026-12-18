@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-18 12:58 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-18 22:09 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [SoPilot](https://yourhack.ai/directory/sopilot) | AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage | Marketing & Sales | 2026-12-18 |
 | [IdeaProof](https://yourhack.ai/directory/ideaproof) | AI startup idea validator | AI | 2026-12-17 |
 | [PDF Text Tools](https://yourhack.ai/directory/pdftexttools) | Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded,… | Tools | 2026-12-14 |
 | [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb) | Syncs text and images across devices | Productivity | 2026-12-12 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [WhatsTrending](https://yourhack.ai/directory/whatstrending) | What is trending in AI, measured daily | AI | 2026-12-02 |
 | [justmeme.wtf](https://yourhack.ai/directory/justmeme) | AI meme generator: describe it, get a meme | AI | 2026-12-02 |
 | [superagnt](https://yourhack.ai/directory/superagnt) | Marketing plugin for Claude and ChatGPT that helps businesses find customers through outbound, SEO and ads. | Marketing & Sales | 2026-12-01 |
-| [AiToolsList.Tools](https://yourhack.ai/directory/aitoolslist) | Curated directory of AI tools, SaaS products, and productivity software | AI | 2026-11-30 |
 
 ## All launches by category
 
@@ -98,6 +98,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Marketing & Sales
 
+- [SoPilot](https://yourhack.ai/directory/sopilot): AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage · [sopilot.net](https://sopilot.net/)
 - [propello](https://yourhack.ai/directory/propello): The distribution playbook, gamified · [propello.dev](https://propello.dev/)
 - [VibeKing](https://yourhack.ai/directory/vibeking): Discover what people are building with AI · [vibeking.fun](https://vibeking.fun/)
 - [superagnt](https://yourhack.ai/directory/superagnt): Marketing plugin for Claude and ChatGPT that helps businesses find customers through outbound, SEO and ads. · [superagnt.com](https://www.superagnt.com/)
