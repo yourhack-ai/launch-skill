@@ -1325,7 +1325,7 @@
       "name": "Placeholder Photo URL Builder",
       "category": "developer",
       "url": "https://yourhack.ai/picsum-url-builder",
-      "description": "Build Lorem Picsum image URLs (picsum.photos) for any size: a random photo each load, or add a seed for the same photo every time. Grayscale and blur too.",
+      "description": "Get a random Lorem Picsum image URL (picsum.photos) for any size: a new photo each load, or add a seed for the same one. Grayscale and blur too.",
       "keywords": [
         "lorem picsum",
         "picsum url builder",
@@ -5577,7 +5577,7 @@
       "name": "Airdrop Value Calculator",
       "category": "crypto",
       "url": "https://yourhack.ai/airdrop-value-calculator",
-      "description": "How much is your airdrop worth? Enter the tokens you received and the token price to see the total value, plus the value per wallet if you farmed it on several.",
+      "description": "How much is my airdrop worth? Enter the tokens you got and the token price to see the total value, and the value per wallet if you farmed several.",
       "keywords": [
         "airdrop value calculator",
         "crypto airdrop calculator",
@@ -5955,7 +5955,7 @@
       "name": "Week of the Month Finder",
       "category": "datetime",
       "url": "https://yourhack.ai/week-of-month-finder",
-      "description": "See which week of the month today (or any date) is in, and whether it is the 1st, 2nd, 3rd, 4th or last Monday, Wednesday or Friday of the month.",
+      "description": "Which week of the month is today (1st, 2nd, 3rd, 4th or last)? Also which weekday it is, like the second Tuesday or the last Friday.",
       "keywords": [
         "week of the month",
         "which week of month",
