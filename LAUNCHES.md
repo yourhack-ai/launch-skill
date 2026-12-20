@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-19 12:28 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-20 21:44 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Calculora — Free Online Calculators for Math, Finance…](https://yourhack.ai/directory/calculora) | Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions —… | Tools | 2026-12-20 |
 | [SoPilot](https://yourhack.ai/directory/sopilot) | AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage | Marketing & Sales | 2026-12-18 |
 | [IdeaProof](https://yourhack.ai/directory/ideaproof) | AI startup idea validator | AI | 2026-12-17 |
 | [PDF Text Tools](https://yourhack.ai/directory/pdftexttools) | Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded,… | Tools | 2026-12-14 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [WhatsTrending](https://yourhack.ai/directory/whatstrending) | What is trending in AI, measured daily | AI | 2026-12-02 |
 | [justmeme.wtf](https://yourhack.ai/directory/justmeme) | AI meme generator: describe it, get a meme | AI | 2026-12-02 |
 | [superagnt](https://yourhack.ai/directory/superagnt) | Marketing plugin for Claude and ChatGPT that helps businesses find customers through outbound, SEO and ads. | Marketing & Sales | 2026-12-01 |
-| [AiToolsList.Tools](https://yourhack.ai/directory/aitoolslist) | Curated directory of AI tools, SaaS products, and productivity software | AI | 2026-11-30 |
 
 ## All launches by category
 
@@ -166,6 +166,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Tools
 
+- [Calculora — Free Online Calculators for Math, Finance…](https://yourhack.ai/directory/calculora): Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions — built for… · [calculora.net](https://calculora.net/)
 - [PDF Text Tools](https://yourhack.ai/directory/pdftexttools): Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded, no signup… · [pdftexttools.com](https://pdftexttools.com/)
 - [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch): Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per bar, and… · [keepbatch.com](https://keepbatch.com/tools/soap-cost-calculator)
 - [TelegramUserID](https://yourhack.ai/directory/telegramuserid): Find your Telegram user ID, chat ID or channel ID · [telegramuserid.com](https://telegramuserid.com/)

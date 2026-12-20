@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 109,
+  "count": 110,
   "launches": [
+    {
+      "id": "calculora",
+      "name": "Calculora — Free Online Calculators for Math, Finance…",
+      "url": "https://yourhack.ai/directory/calculora",
+      "externalUrl": "https://calculora.net/",
+      "tagline": "Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions — built for…",
+      "category": "tools",
+      "listedAt": "2026-12-20",
+      "featured": false
+    },
     {
       "id": "sopilot",
       "name": "SoPilot",
