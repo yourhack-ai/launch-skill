@@ -1,6 +1,6 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 111,
+  "count": 110,
   "launches": [
     {
       "id": "calculora",
@@ -1040,16 +1040,6 @@
       "tagline": "HTTP, web, and software error code reference",
       "category": "developer",
       "listedAt": "2026-08-02",
-      "featured": false
-    },
-    {
-      "id": "aicouple",
-      "name": "AI Couple",
-      "url": "https://yourhack.ai/directory/aicouple",
-      "externalUrl": "https://www.aicouple.org/",
-      "tagline": "Generates romantic scenes from photos",
-      "category": "ai",
-      "listedAt": "2026-07-31",
       "featured": false
     },
     {

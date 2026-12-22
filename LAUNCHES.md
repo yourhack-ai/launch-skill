@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-22 00:46 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-22 14:18 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -71,7 +71,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [GPTPromptMaker](https://yourhack.ai/directory/gptpromptmaker): Generates structured prompts for AI tools · [gptpromptmaker.com](https://www.gptpromptmaker.com/)
 - [sudoai.net](https://yourhack.ai/directory/sudoai): Provides free client-side AI tools and practitioner guides. · [sudoai.net](https://sudoai.net/)
 - [Vynaris](https://yourhack.ai/directory/vynaris): Routes requests to cheapest AI model meeting quality standards · [vynaris.com](https://vynaris.com/)
-- [AI Couple](https://yourhack.ai/directory/aicouple): Generates romantic scenes from photos · [aicouple.org](https://www.aicouple.org/)
 - [Skin Enhancer AI](https://yourhack.ai/directory/skin-enhancer): Restores natural skin texture and sharpens facial clarity · [skin-enhancer.com](https://www.skin-enhancer.com/)
 
 ### Developer Tools
