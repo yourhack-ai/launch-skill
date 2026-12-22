@@ -1,6 +1,6 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 110,
+  "count": 111,
   "launches": [
     {
       "id": "calculora",
@@ -109,6 +109,16 @@
       "externalUrl": "https://supastack.dev/",
       "tagline": "Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and Windows.…",
       "category": "developer",
+      "listedAt": "2026-12-05",
+      "featured": false
+    },
+    {
+      "id": "seedream55",
+      "name": "Seedream 5.5",
+      "url": "https://yourhack.ai/directory/seedream55",
+      "externalUrl": "https://seedream55.io/",
+      "tagline": "Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free credits with…",
+      "category": "ai",
       "listedAt": "2026-12-05",
       "featured": false
     },
