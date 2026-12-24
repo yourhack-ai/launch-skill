@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 109,
+  "count": 110,
   "launches": [
+    {
+      "id": "papero",
+      "name": "Papero",
+      "url": "https://yourhack.ai/directory/papero",
+      "externalUrl": "https://papero.dev/",
+      "tagline": "Straightens scanned PDFs and photos of pages, right in your browser",
+      "category": "productivity",
+      "listedAt": "2026-12-24",
+      "featured": false
+    },
     {
       "id": "calculora",
       "name": "Calculora — Free Online Calculators for Math, Finance…",
