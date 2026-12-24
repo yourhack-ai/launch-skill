@@ -1,6 +1,6 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 110,
+  "count": 109,
   "launches": [
     {
       "id": "calculora",
@@ -20,16 +20,6 @@
       "tagline": "AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage",
       "category": "marketing",
       "listedAt": "2026-12-18",
-      "featured": false
-    },
-    {
-      "id": "ideaproof",
-      "name": "IdeaProof",
-      "url": "https://yourhack.ai/directory/ideaproof",
-      "externalUrl": "https://ideaproof.io/",
-      "tagline": "AI startup idea validator",
-      "category": "ai",
-      "listedAt": "2026-12-17",
       "featured": false
     },
     {
