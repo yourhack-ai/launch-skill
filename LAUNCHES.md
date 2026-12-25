@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-25 06:23 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-25 18:49 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Meter Down](https://yourhack.ai/directory/dhaiwat) | Race an auto-rickshaw through Bengaluru traffic in your browser | Games & Entertainment | 2026-12-25 |
 | [OLVA.ai](https://yourhack.ai/directory/olva) | OLVA delivers live meeting intelligence for Zoom, Meet, Teams, and in-person conversations without joining… | Productivity | 2026-12-24 |
 | [Papero](https://yourhack.ai/directory/papero) | Straightens scanned PDFs and photos of pages, right in your browser | Productivity | 2026-12-24 |
 | [Calculora — Free Online Calculators for Math, Finance…](https://yourhack.ai/directory/calculora) | Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions —… | Tools | 2026-12-20 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [aiai.dog](https://yourhack.ai/directory/aiai-dog) | Meet Byte, your AI dog companion | Games & Entertainment | 2026-12-02 |
 | [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit) | Free multiplayer 3D cat game in your browser | Games & Entertainment | 2026-12-02 |
 | [liquidation.lol](https://yourhack.ai/directory/liquidation-lol) | Watch crypto traders get liquidated in real time | Finance | 2026-12-02 |
-| [WhatsTrending](https://yourhack.ai/directory/whatstrending) | What is trending in AI, measured daily | AI | 2026-12-02 |
 
 ## All launches by category
 
@@ -149,6 +149,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Games & Entertainment
 
+- [Meter Down](https://yourhack.ai/directory/dhaiwat): Race an auto-rickshaw through Bengaluru traffic in your browser · [meterdown.dhaiwat.com](https://meterdown.dhaiwat.com/)
 - [aiai.dog](https://yourhack.ai/directory/aiai-dog): Meet Byte, your AI dog companion · [aiai.dog](https://aiai.dog/)
 - [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit): Free multiplayer 3D cat game in your browser · [pawpetit.com](https://pawpetit.com/)
 - [The Dragon's Day Off](https://yourhack.ai/directory/dessaguide): Talk a dragon into toasting one slice of bread in two minutes · [dessaguide.com](https://dessaguide.com/the-dragons-day-off)

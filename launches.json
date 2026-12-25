@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 111,
+  "count": 112,
   "launches": [
+    {
+      "id": "dhaiwat",
+      "name": "Meter Down",
+      "url": "https://yourhack.ai/directory/dhaiwat",
+      "externalUrl": "https://meterdown.dhaiwat.com/",
+      "tagline": "Race an auto-rickshaw through Bengaluru traffic in your browser",
+      "category": "games",
+      "listedAt": "2026-12-25",
+      "featured": false
+    },
     {
       "id": "olva",
       "name": "OLVA.ai",
