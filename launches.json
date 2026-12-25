@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 110,
+  "count": 111,
   "launches": [
+    {
+      "id": "olva",
+      "name": "OLVA.ai",
+      "url": "https://yourhack.ai/directory/olva",
+      "externalUrl": "https://olva.ai/",
+      "tagline": "OLVA delivers live meeting intelligence for Zoom, Meet, Teams, and in-person conversations without joining as a bot.…",
+      "category": "productivity",
+      "listedAt": "2026-12-24",
+      "featured": false
+    },
     {
       "id": "papero",
       "name": "Papero",
