@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-25 18:49 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-26 13:24 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Alma](https://yourhack.ai/directory/alma) | An open-source AI agent app that shows your coding agents as clean chats on desktop and phone | AI | 2026-12-26 |
 | [Meter Down](https://yourhack.ai/directory/dhaiwat) | Race an auto-rickshaw through Bengaluru traffic in your browser | Games & Entertainment | 2026-12-25 |
 | [OLVA.ai](https://yourhack.ai/directory/olva) | OLVA delivers live meeting intelligence for Zoom, Meet, Teams, and in-person conversations without joining… | Productivity | 2026-12-24 |
 | [Papero](https://yourhack.ai/directory/papero) | Straightens scanned PDFs and photos of pages, right in your browser | Productivity | 2026-12-24 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [TelegramUserID](https://yourhack.ai/directory/telegramuserid) | Find your Telegram user ID, chat ID or channel ID | Tools | 2026-12-02 |
 | [aiai.dog](https://yourhack.ai/directory/aiai-dog) | Meet Byte, your AI dog companion | Games & Entertainment | 2026-12-02 |
 | [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit) | Free multiplayer 3D cat game in your browser | Games & Entertainment | 2026-12-02 |
-| [liquidation.lol](https://yourhack.ai/directory/liquidation-lol) | Watch crypto traders get liquidated in real time | Finance | 2026-12-02 |
 
 ## All launches by category
 
@@ -48,6 +48,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### AI
 
+- [Alma](https://yourhack.ai/directory/alma): An open-source AI agent app that shows your coding agents as clean chats on desktop and phone · [alma.now](https://alma.now/)
 - [Seedream 5.5](https://yourhack.ai/directory/seedream55): Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free credits with… · [seedream55.io](https://seedream55.io/)
 - [WhatsTrending](https://yourhack.ai/directory/whatstrending): What is trending in AI, measured daily · [whatstrending.ai](https://whatstrending.ai/)
 - [justmeme.wtf](https://yourhack.ai/directory/justmeme): AI meme generator: describe it, get a meme · [justmeme.wtf](https://justmeme.wtf/)

@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 112,
+  "count": 113,
   "launches": [
+    {
+      "id": "alma",
+      "name": "Alma",
+      "url": "https://yourhack.ai/directory/alma",
+      "externalUrl": "https://alma.now/",
+      "tagline": "An open-source AI agent app that shows your coding agents as clean chats on desktop and phone",
+      "category": "ai",
+      "listedAt": "2026-12-26",
+      "featured": false
+    },
     {
       "id": "dhaiwat",
       "name": "Meter Down",
