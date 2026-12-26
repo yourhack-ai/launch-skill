@@ -1,7 +1,27 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 113,
+  "count": 115,
   "launches": [
+    {
+      "id": "ai-eve-bamboo-dawn",
+      "name": "AI EVe — A.com EV",
+      "url": "https://yourhack.ai/directory/ai-eve-bamboo-dawn",
+      "externalUrl": "https://ai-eve-bamboo-dawn.pages.dev/",
+      "tagline": "Pre-production EV design study by A.com Mobility Inc. · $0 priority reservation: https://EVorder.ai.studio",
+      "category": "design",
+      "listedAt": "2026-12-26",
+      "featured": false
+    },
+    {
+      "id": "ptero",
+      "name": "Ptero",
+      "url": "https://yourhack.ai/directory/ptero",
+      "externalUrl": "https://ptero.pro/",
+      "tagline": "Free AI chat platform with multiple powerful models. No signup, completely private and open-source. Try it now!",
+      "category": "ai",
+      "listedAt": "2026-12-26",
+      "featured": false
+    },
     {
       "id": "alma",
       "name": "Alma",
