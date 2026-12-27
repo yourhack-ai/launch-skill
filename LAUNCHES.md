@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-26 22:00 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-27 22:26 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Aback Jobs](https://yourhack.ai/directory/abackjobs) | Every open job in one search, with free interview preparation | Productivity | 2026-12-27 |
 | [AI EVe — A.com EV](https://yourhack.ai/directory/ai-eve-bamboo-dawn) | Pre-production EV design study by A.com Mobility Inc. · $0 priority reservation: https://EVorder.ai.studio | Design & Creative | 2026-12-26 |
 | [Ptero](https://yourhack.ai/directory/ptero) | Free AI chat platform with multiple powerful models. No signup, completely private and open-source. Try it… | AI | 2026-12-26 |
 | [Alma](https://yourhack.ai/directory/alma) | An open-source AI agent app that shows your coding agents as clean chats on desktop and phone | AI | 2026-12-26 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI | 2026-12-05 |
 | [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales | 2026-12-02 |
 | [VibeKing](https://yourhack.ai/directory/vibeking) | Discover what people are building with AI | Marketing & Sales | 2026-12-02 |
-| [TelegramUserID](https://yourhack.ai/directory/telegramuserid) | Find your Telegram user ID, chat ID or channel ID | Tools | 2026-12-02 |
 
 ## All launches by category
 
@@ -109,6 +109,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Productivity
 
+- [Aback Jobs](https://yourhack.ai/directory/abackjobs): Every open job in one search, with free interview preparation · [abackjobs.com](https://abackjobs.com/)
 - [OLVA.ai](https://yourhack.ai/directory/olva): OLVA delivers live meeting intelligence for Zoom, Meet, Teams, and in-person conversations without joining as a bot.… · [olva.ai](https://olva.ai/)
 - [Papero](https://yourhack.ai/directory/papero): Straightens scanned PDFs and photos of pages, right in your browser · [papero.dev](https://papero.dev/)
 - [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb): Syncs text and images across devices · [cpcpcbcb.com](https://cpcpcbcb.com/)

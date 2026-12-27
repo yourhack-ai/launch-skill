@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 115,
+  "count": 116,
   "launches": [
+    {
+      "id": "abackjobs",
+      "name": "Aback Jobs",
+      "url": "https://yourhack.ai/directory/abackjobs",
+      "externalUrl": "https://abackjobs.com/",
+      "tagline": "Every open job in one search, with free interview preparation",
+      "category": "productivity",
+      "listedAt": "2026-12-27",
+      "featured": false
+    },
     {
       "id": "ai-eve-bamboo-dawn",
       "name": "AI EVe — A.com EV",
