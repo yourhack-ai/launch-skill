@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-27 22:26 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-28 06:54 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [dayStoic.com](https://yourhack.ai/directory/daystoic) | Build a daily Stoic practice with timeless wisdom, thoughtful commentary and practical reflection prompts… | Productivity | 2026-12-27 |
 | [Aback Jobs](https://yourhack.ai/directory/abackjobs) | Every open job in one search, with free interview preparation | Productivity | 2026-12-27 |
 | [AI EVe — A.com EV](https://yourhack.ai/directory/ai-eve-bamboo-dawn) | Pre-production EV design study by A.com Mobility Inc. · $0 priority reservation: https://EVorder.ai.studio | Design & Creative | 2026-12-26 |
 | [Ptero](https://yourhack.ai/directory/ptero) | Free AI chat platform with multiple powerful models. No signup, completely private and open-source. Try it… | AI | 2026-12-26 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [supastack](https://yourhack.ai/directory/supastack) | Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and… | Developer Tools | 2026-12-05 |
 | [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI | 2026-12-05 |
 | [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales | 2026-12-02 |
-| [VibeKing](https://yourhack.ai/directory/vibeking) | Discover what people are building with AI | Marketing & Sales | 2026-12-02 |
 
 ## All launches by category
 
@@ -109,6 +109,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Productivity
 
+- [dayStoic.com](https://yourhack.ai/directory/daystoic): Build a daily Stoic practice with timeless wisdom, thoughtful commentary and practical reflection prompts delivered to… · [daystoic.com](https://www.daystoic.com/)
 - [Aback Jobs](https://yourhack.ai/directory/abackjobs): Every open job in one search, with free interview preparation · [abackjobs.com](https://abackjobs.com/)
 - [OLVA.ai](https://yourhack.ai/directory/olva): OLVA delivers live meeting intelligence for Zoom, Meet, Teams, and in-person conversations without joining as a bot.… · [olva.ai](https://olva.ai/)
 - [Papero](https://yourhack.ai/directory/papero): Straightens scanned PDFs and photos of pages, right in your browser · [papero.dev](https://papero.dev/)
@@ -184,6 +185,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Random Pokemon Generator](https://yourhack.ai/directory/randompokemon): Roll a random Pokemon from all 1025 species, filtered by type, generation or region. · [randompokemon.online](https://randompokemon.online/)
 - [Wheel Spinner](https://yourhack.ai/directory/randomizerlab): Random outcome generator with editable entries and features · [randomizerlab.com](https://randomizerlab.com/wheel-spinner/)
 - [Homade Salon Staff Utilization Calculator](https://yourhack.ai/directory/homade): Compare available and booked specialist hours in a salon · [homade.ru](https://homade.ru/downloads/kalkulyator-zagruzki-masterov.html)
+- [Auto555 Car Rental Utilization Calculator](https://yourhack.ai/directory/auto555): Compare booked vehicle days and export a rental fleet estimate · [auto555.ru](https://auto555.ru/downloads/kalkulyator-zagruzki-avto.html)
 - [Toolbantu](https://yourhack.ai/directory/toolbantu): Free, browser-based tools for image compression, JSON formatting, and more. · [toolbantu.com](https://toolbantu.com/)
 - [Cooking Calculators & Converters](https://yourhack.ai/directory/utilovo-3): Converts between units for cooking, baking, and air fryer use · [utilovo.com](https://utilovo.com/tools/cooking/)
 - [ScanChess](https://yourhack.ai/directory/scanchess): Converts chess board images and handwritten scoresheets to FEN and PGN · [scanchess.com](https://scanchess.com/)
