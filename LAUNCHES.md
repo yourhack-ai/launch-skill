@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-28 06:54 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-28 22:40 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,9 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [AI Vis Report](https://yourhack.ai/directory/aivisreport) | White-label AI search reports for SEO agencies | Marketing & Sales | 2026-12-28 |
+| [Marketing Agent AI](https://yourhack.ai/directory/marketingagentai) | Marketing Agent AI is your AI marketing agent: social posts, emails, blogs, landing pages and video scripts… | Marketing & Sales | 2026-12-28 |
+| [CDMX Roam](https://yourhack.ai/directory/radar-normativo) | Walk and drive around Mexico City in a 3D open world, free in your browser | Games & Entertainment | 2026-12-28 |
 | [dayStoic.com](https://yourhack.ai/directory/daystoic) | Build a daily Stoic practice with timeless wisdom, thoughtful commentary and practical reflection prompts… | Productivity | 2026-12-27 |
 | [Aback Jobs](https://yourhack.ai/directory/abackjobs) | Every open job in one search, with free interview preparation | Productivity | 2026-12-27 |
 | [AI EVe — A.com EV](https://yourhack.ai/directory/ai-eve-bamboo-dawn) | Pre-production EV design study by A.com Mobility Inc. · $0 priority reservation: https://EVorder.ai.studio | Design & Creative | 2026-12-26 |
@@ -38,9 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch) | Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per… | Tools | 2026-12-06 |
 | [Vibe Coding Builders](https://yourhack.ai/directory/vibecoding) | Find someone one stage ahead of you, building with AI | Social & Community | 2026-12-06 |
 | [Cholobondhu](https://yourhack.ai/directory/cholobondhu) | Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… | Social & Community | 2026-12-06 |
-| [supastack](https://yourhack.ai/directory/supastack) | Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and… | Developer Tools | 2026-12-05 |
-| [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI | 2026-12-05 |
-| [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales | 2026-12-02 |
 
 ## All launches by category
 
@@ -99,6 +99,8 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Marketing & Sales
 
+- [AI Vis Report](https://yourhack.ai/directory/aivisreport): White-label AI search reports for SEO agencies · [aivisreport.com](https://aivisreport.com/)
+- [Marketing Agent AI](https://yourhack.ai/directory/marketingagentai): Marketing Agent AI is your AI marketing agent: social posts, emails, blogs, landing pages and video scripts written in… · [marketingagentai.com](https://marketingagentai.com/)
 - [SoPilot](https://yourhack.ai/directory/sopilot): AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage · [sopilot.net](https://sopilot.net/)
 - [propello](https://yourhack.ai/directory/propello): The distribution playbook, gamified · [propello.dev](https://propello.dev/)
 - [VibeKing](https://yourhack.ai/directory/vibeking): Discover what people are building with AI · [vibeking.fun](https://vibeking.fun/)
@@ -154,6 +156,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Games & Entertainment
 
+- [CDMX Roam](https://yourhack.ai/directory/radar-normativo): Walk and drive around Mexico City in a 3D open world, free in your browser · [radar-normativo.com.mx](https://radar-normativo.com.mx/cdmx-roam/)
 - [Meter Down](https://yourhack.ai/directory/dhaiwat): Race an auto-rickshaw through Bengaluru traffic in your browser · [meterdown.dhaiwat.com](https://meterdown.dhaiwat.com/)
 - [aiai.dog](https://yourhack.ai/directory/aiai-dog): Meet Byte, your AI dog companion · [aiai.dog](https://aiai.dog/)
 - [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit): Free multiplayer 3D cat game in your browser · [pawpetit.com](https://pawpetit.com/)

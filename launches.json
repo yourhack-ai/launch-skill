@@ -1,7 +1,37 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 118,
+  "count": 121,
   "launches": [
+    {
+      "id": "aivisreport",
+      "name": "AI Vis Report",
+      "url": "https://yourhack.ai/directory/aivisreport",
+      "externalUrl": "https://aivisreport.com/",
+      "tagline": "White-label AI search reports for SEO agencies",
+      "category": "marketing",
+      "listedAt": "2026-12-28",
+      "featured": false
+    },
+    {
+      "id": "marketingagentai",
+      "name": "Marketing Agent AI",
+      "url": "https://yourhack.ai/directory/marketingagentai",
+      "externalUrl": "https://marketingagentai.com/",
+      "tagline": "Marketing Agent AI is your AI marketing agent: social posts, emails, blogs, landing pages and video scripts written in…",
+      "category": "marketing",
+      "listedAt": "2026-12-28",
+      "featured": false
+    },
+    {
+      "id": "radar-normativo",
+      "name": "CDMX Roam",
+      "url": "https://yourhack.ai/directory/radar-normativo",
+      "externalUrl": "https://radar-normativo.com.mx/cdmx-roam/",
+      "tagline": "Walk and drive around Mexico City in a 3D open world, free in your browser",
+      "category": "games",
+      "listedAt": "2026-12-28",
+      "featured": false
+    },
     {
       "id": "daystoic",
       "name": "dayStoic.com",
