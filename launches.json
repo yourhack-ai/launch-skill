@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 123,
+  "count": 124,
   "launches": [
+    {
+      "id": "opensurgery",
+      "name": "OpenSurgery",
+      "url": "https://yourhack.ai/directory/opensurgery",
+      "externalUrl": "https://www.opensurgery.com/",
+      "tagline": "Practice a simulated gallbladder removal in your browser, using your own hands",
+      "category": "education",
+      "listedAt": "2026-12-29",
+      "featured": false
+    },
     {
       "id": "getyardtally",
       "name": "YardTally",

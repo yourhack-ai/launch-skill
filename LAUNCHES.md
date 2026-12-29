@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-29 07:22 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-29 20:07 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [OpenSurgery](https://yourhack.ai/directory/opensurgery) | Practice a simulated gallbladder removal in your browser, using your own hands | Education | 2026-12-29 |
 | [YardTally](https://yourhack.ai/directory/getyardtally) | Free concrete, mulch, gravel, fence, deck, roof pitch, paint, and landscape calculators. US &\#38; metric… | Tools | 2026-12-29 |
 | [Docuklin](https://yourhack.ai/directory/docuklin) | Make a free estimate, quote, invoice or contract in your browser. PDF and Word download, no signup, nothing… | Finance | 2026-12-29 |
 | [AI Vis Report](https://yourhack.ai/directory/aivisreport) | White-label AI search reports for SEO agencies | Marketing & Sales | 2026-12-28 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb) | Syncs text and images across devices | Productivity | 2026-12-12 |
 | [SameSame](https://yourhack.ai/directory/fgiust) | Find similar products by image on Amazon, Temu, AliExpress and eBay | Ecommerce | 2026-12-11 |
 | [EstudiaFacil](https://yourhack.ai/directory/estudiafacil) | AI study tools from your notes, PDFs and videos | Education | 2026-12-10 |
-| [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch) | Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per… | Tools | 2026-12-06 |
 
 ## All launches by category
 
@@ -151,6 +151,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Education
 
+- [OpenSurgery](https://yourhack.ai/directory/opensurgery): Practice a simulated gallbladder removal in your browser, using your own hands · [opensurgery.com](https://www.opensurgery.com/)
 - [EstudiaFacil](https://yourhack.ai/directory/estudiafacil): AI study tools from your notes, PDFs and videos · [estudiafacil.es](https://estudiafacil.es/)
 - [Eppika App](https://yourhack.ai/directory/eppika): Learn languages by reading books you love · [eppika.com](https://eppika.com/)
 - [Languals](https://yourhack.ai/directory/languals-2): Language learning through spoken conversation · [languals.fr](https://languals.fr/)
