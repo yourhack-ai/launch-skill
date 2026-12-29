@@ -1,7 +1,27 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 121,
+  "count": 123,
   "launches": [
+    {
+      "id": "getyardtally",
+      "name": "YardTally",
+      "url": "https://yourhack.ai/directory/getyardtally",
+      "externalUrl": "https://getyardtally.com/",
+      "tagline": "Free concrete, mulch, gravel, fence, deck, roof pitch, paint, and landscape calculators. US &#38; metric units, bag…",
+      "category": "tools",
+      "listedAt": "2026-12-29",
+      "featured": false
+    },
+    {
+      "id": "docuklin",
+      "name": "Docuklin",
+      "url": "https://yourhack.ai/directory/docuklin",
+      "externalUrl": "https://docuklin.com/",
+      "tagline": "Make a free estimate, quote, invoice or contract in your browser. PDF and Word download, no signup, nothing uploaded.",
+      "category": "finance",
+      "listedAt": "2026-12-29",
+      "featured": false
+    },
     {
       "id": "aivisreport",
       "name": "AI Vis Report",

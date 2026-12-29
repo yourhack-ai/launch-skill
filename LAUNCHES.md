@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-28 22:40 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-29 07:22 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,8 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [YardTally](https://yourhack.ai/directory/getyardtally) | Free concrete, mulch, gravel, fence, deck, roof pitch, paint, and landscape calculators. US &\#38; metric… | Tools | 2026-12-29 |
+| [Docuklin](https://yourhack.ai/directory/docuklin) | Make a free estimate, quote, invoice or contract in your browser. PDF and Word download, no signup, nothing… | Finance | 2026-12-29 |
 | [AI Vis Report](https://yourhack.ai/directory/aivisreport) | White-label AI search reports for SEO agencies | Marketing & Sales | 2026-12-28 |
 | [Marketing Agent AI](https://yourhack.ai/directory/marketingagentai) | Marketing Agent AI is your AI marketing agent: social posts, emails, blogs, landing pages and video scripts… | Marketing & Sales | 2026-12-28 |
 | [CDMX Roam](https://yourhack.ai/directory/radar-normativo) | Walk and drive around Mexico City in a 3D open world, free in your browser | Games & Entertainment | 2026-12-28 |
@@ -39,8 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [SameSame](https://yourhack.ai/directory/fgiust) | Find similar products by image on Amazon, Temu, AliExpress and eBay | Ecommerce | 2026-12-11 |
 | [EstudiaFacil](https://yourhack.ai/directory/estudiafacil) | AI study tools from your notes, PDFs and videos | Education | 2026-12-10 |
 | [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch) | Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per… | Tools | 2026-12-06 |
-| [Vibe Coding Builders](https://yourhack.ai/directory/vibecoding) | Find someone one stage ahead of you, building with AI | Social & Community | 2026-12-06 |
-| [Cholobondhu](https://yourhack.ai/directory/cholobondhu) | Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… | Social & Community | 2026-12-06 |
 
 ## All launches by category
 
@@ -123,6 +123,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Finance
 
+- [Docuklin](https://yourhack.ai/directory/docuklin): Make a free estimate, quote, invoice or contract in your browser. PDF and Word download, no signup, nothing uploaded. · [docuklin.com](https://docuklin.com/)
 - [liquidation.lol](https://yourhack.ai/directory/liquidation-lol): Watch crypto traders get liquidated in real time · [liquidation.lol](https://liquidation.lol/)
 - [Free MRR growth calculator](https://yourhack.ai/directory/kossinlabs): Project SaaS MRR month by month from new revenue, churn and expansion, and see the ceiling where churn cancels growth. · [kossinlabs.com](https://kossinlabs.com/tools/mrr-growth-calculator/)
 - [SnapPChart](https://yourhack.ai/directory/snappchart): AI that grades your trading chart before you enter · [snappchart.app](https://www.snappchart.app/)
@@ -176,6 +177,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Tools
 
+- [YardTally](https://yourhack.ai/directory/getyardtally): Free concrete, mulch, gravel, fence, deck, roof pitch, paint, and landscape calculators. US &\#38; metric units, bag… · [getyardtally.com](https://getyardtally.com/)
 - [Calculora — Free Online Calculators for Math, Finance…](https://yourhack.ai/directory/calculora): Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions — built for… · [calculora.net](https://calculora.net/)
 - [PDF Text Tools](https://yourhack.ai/directory/pdftexttools): Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded, no signup… · [pdftexttools.com](https://pdftexttools.com/)
 - [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch): Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per bar, and… · [keepbatch.com](https://keepbatch.com/tools/soap-cost-calculator)
