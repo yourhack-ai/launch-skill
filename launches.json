@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 124,
+  "count": 125,
   "launches": [
+    {
+      "id": "driveslovenia",
+      "name": "Drive Slovenia",
+      "url": "https://yourhack.ai/directory/driveslovenia",
+      "externalUrl": "https://driveslovenia.com/",
+      "tagline": "Drive across all of Slovenia on real roads in 3D, right in your browser",
+      "category": "games",
+      "listedAt": "2026-12-30",
+      "featured": false
+    },
     {
       "id": "opensurgery",
       "name": "OpenSurgery",
