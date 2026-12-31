@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 125,
+  "count": 126,
   "launches": [
+    {
+      "id": "dtok",
+      "name": "ai-panel",
+      "url": "https://yourhack.ai/directory/dtok",
+      "externalUrl": "https://ai.dtok.io/",
+      "tagline": "Open-source self-hosted AI API gateway with built-in token billing, multi-provider routing, and usage dashboard.",
+      "category": "developer",
+      "listedAt": "2026-12-31",
+      "featured": false
+    },
     {
       "id": "driveslovenia",
       "name": "Drive Slovenia",
