@@ -1,7 +1,27 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 126,
+  "count": 128,
   "launches": [
+    {
+      "id": "myjobsconnect",
+      "name": "myjobsconnect: jobs in every industry across Nigeria",
+      "url": "https://yourhack.ai/directory/myjobsconnect",
+      "externalUrl": "https://www.myjobsconnect.co/",
+      "tagline": "Find jobs in every industry across Nigeria, from banking to oil and gas, tech, NGOs and government.",
+      "category": "other",
+      "listedAt": "2027-01-02",
+      "featured": false
+    },
+    {
+      "id": "tethercli",
+      "name": "Tether",
+      "url": "https://yourhack.ai/directory/tethercli",
+      "externalUrl": "https://tethercli.space/",
+      "tagline": "Control iPhones, iOS simulators and Android devices from your Mac or browser",
+      "category": "developer",
+      "listedAt": "2027-01-02",
+      "featured": false
+    },
     {
       "id": "dtok",
       "name": "ai-panel",

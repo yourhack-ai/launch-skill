@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-31 19:58 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2027-01-02 18:32 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,8 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [myjobsconnect: jobs in every industry across Nigeria](https://yourhack.ai/directory/myjobsconnect) | Find jobs in every industry across Nigeria, from banking to oil and gas, tech, NGOs and government. | Other | 2027-01-02 |
+| [Tether](https://yourhack.ai/directory/tethercli) | Control iPhones, iOS simulators and Android devices from your Mac or browser | Developer Tools | 2027-01-02 |
 | [ai-panel](https://yourhack.ai/directory/dtok) | Open-source self-hosted AI API gateway with built-in token billing, multi-provider routing, and usage… | Developer Tools | 2026-12-31 |
 | [Drive Slovenia](https://yourhack.ai/directory/driveslovenia) | Drive across all of Slovenia on real roads in 3D, right in your browser | Games & Entertainment | 2026-12-30 |
 | [OpenSurgery](https://yourhack.ai/directory/opensurgery) | Practice a simulated gallbladder removal in your browser, using your own hands | Education | 2026-12-29 |
@@ -39,8 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [Papero](https://yourhack.ai/directory/papero) | Straightens scanned PDFs and photos of pages, right in your browser | Productivity | 2026-12-24 |
 | [Calculora — Free Online Calculators for Math, Finance…](https://yourhack.ai/directory/calculora) | Calculora offers free, accurate calculators and tools for math, finance, health, and everyday conversions —… | Tools | 2026-12-20 |
 | [SoPilot](https://yourhack.ai/directory/sopilot) | AI social media marketing for X: find trending posts, draft with AI, schedule and auto-engage | Marketing & Sales | 2026-12-18 |
-| [PDF Text Tools](https://yourhack.ai/directory/pdftexttools) | Free PDF and text tools that run entirely in your browser — files are processed on-device, never uploaded,… | Tools | 2026-12-14 |
-| [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb) | Syncs text and images across devices | Productivity | 2026-12-12 |
 
 ## All launches by category
 
@@ -76,6 +76,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Developer Tools
 
+- [Tether](https://yourhack.ai/directory/tethercli): Control iPhones, iOS simulators and Android devices from your Mac or browser · [tethercli.space](https://tethercli.space/)
 - [ai-panel](https://yourhack.ai/directory/dtok): Open-source self-hosted AI API gateway with built-in token billing, multi-provider routing, and usage dashboard. · [ai.dtok.io](https://ai.dtok.io/)
 - [supastack](https://yourhack.ai/directory/supastack): Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and Windows.… · [supastack.dev](https://supastack.dev/)
 - [NoReason](https://yourhack.ai/directory/noreason): Chaos as a Service · [noreason.io](https://www.noreason.io/generate)
@@ -215,6 +216,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Other
 
+- [myjobsconnect: jobs in every industry across Nigeria](https://yourhack.ai/directory/myjobsconnect): Find jobs in every industry across Nigeria, from banking to oil and gas, tech, NGOs and government. · [myjobsconnect.co](https://www.myjobsconnect.co/)
 - [This Pic Can Change](https://yourhack.ai/directory/hugehard): Compress images to size and turn videos into Live Photos on device · [hugehard.app](https://hugehard.app/)
 
 ## 1078 free browser tools
